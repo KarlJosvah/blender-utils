@@ -1,0 +1,24 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+e352ced0-5ad4-4ed3-a530-ac9c8fb69de3:Characters:Characters
+a956d551-f4e4-4369-b741-99b59df3ae7a:Fauna:Fauna
+9de85185-8678-4a56-af23-6e982754799f:Flora:Flora
+a95c7f78-a0d7-4e15-ab84-d0d6e5cacf08:Flora/Plant:Flora-Plant
+01f7ab4b-90f4-439d-8902-00d8863bb4ab:Flora/Tree:Flora-Tree
+f3285599-de46-450c-b3c4-4a75bb6eb0cb:Materials:Materials
+6d41fd54-524c-4bd6-b407-d6db7ef9ce9c:Outdoor:Outdoor
+375a74e5-be3e-427c-9e50-50d053c1205b:Outdoor/Structure:Outdoor-Structure
+1d781826-ea80-43ba-856a-803a0768d6dc:Terrain:Terrain
+77ae6609-e5b9-4d9d-9e96-b34c3098d51e:Terrain/Dirt:Terrain-Dirt
+cb5f79bc-8413-4f34-bfd9-508f852eb092:Terrain/Road:Terrain-Road
+7c8ec0fc-5642-4d88-8119-5175b3bd34d2:Terrain/Rock:Terrain-Rock
+8ff40b2d-ba64-4c2a-a641-00fcec4d732a:Terrain/Water:Terrain-Water
+8a93f013-febb-4c16-af68-a87da9702de4:Vehicule:Vehicule
+84345d18-9b9a-49f2-87f1-d9cdb50f83cb:Vehicule/Ground:Vehicule-Ground
+7f61eb42-f330-45e8-bb49-f6a1594b2c66:Vehicule/Ground/Car:Vehicule-Ground-Car

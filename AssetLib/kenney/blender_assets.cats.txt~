@@ -1,0 +1,84 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+f5ff42da-b9b3-4f5e-8530-c598baee6c2c:Collection:Collection
+60f35d38-1869-4bbb-af56-ebcf08d692c7:Fauna:Fauna
+ba5593de-af76-4ada-82aa-7b0f9b9aab0b:Fauna/Fish:Fauna-Fish
+dbb4136d-f9e9-4e19-8f9c-d6cc88b04927:Flora:Flora
+adb6f7e9-14be-4461-ae7c-d886b916ea75:Flora/Flower:Flora-Flower
+d680a17b-b24d-4039-898e-c585450d8ced:Flora/Hedge:Flora-Hedge
+a5d6dcc0-d312-45d4-991a-8145cda1b968:Flora/Plant:Flora-Plant
+4dfef66c-35fe-4983-a3a6-9fe383f9128a:Flora/Tree:Flora-Tree
+d7fc0492-e855-4825-8bf6-0a430bee273e:Food:Food
+19d1f80f-af67-4efa-bafc-4ff9fefbe10c:Food/Bread:Food-Bread
+893d1fab-9146-469f-8575-bfbfc5603f32:Food/Candy:Food-Candy
+061576d1-f938-4b1c-8bb5-993d1271452b:Food/Contained:Food-Contained
+94deee25-4886-4eaf-b960-d7da51fdc67b:Food/Drink:Food-Drink
+6d70c4be-841e-4099-9a0e-ad5fff17b4de:Food/Fruit:Food-Fruit
+c1bba511-096f-47f8-ac30-a8f9e0ee0a1b:Food/Meal:Food-Meal
+14d0c66b-a26e-41a3-bc21-8c052721fafa:Food/Meat:Food-Meat
+82cdd018-14f7-4b3b-abdd-98d91afa60ce:Food/Milk Product:Food-Milk Product
+4c48ca88-938c-4471-8509-cb8c38bddbe1:Food/Raw:Food-Raw
+165ec373-dcee-4306-9032-d3c1017101c3:Food/Vegetable:Food-Vegetable
+986990eb-1917-4a94-bbb2-5a184fb26826:Furniture_Kit:Furniture_Kit
+65b3e296-744f-4683-84a8-cd9893a144e3:HUD:HUD
+b6e96f4e-6f30-46f1-8bc2-3f12e80f58fa:House:House
+2351e5f0-e114-4187-ae50-539c9f2d1144:House/Column:House-Column
+825bc304-90c7-49d3-b1ba-bfadc42a03a4:House/Door:House-Door
+48d29373-979d-4aa5-bec3-0495209732a7:House/Floor:House-Floor
+3d515c89-8f67-49d9-aa8f-51dbc16a77c9:House/Roof:House-Roof
+edc8e959-f83a-4180-9c32-9d594a645d6d:House/Stairs:House-Stairs
+9c758859-6a1c-42a8-b328-a152147243d1:House/Tower:House-Tower
+6f6d9f95-dc64-4c8f-ab13-be9a8d02b396:House/Wall:House-Wall
+602b9d52-30f0-4a01-a45b-272ebd40b4f5:House/Wall/Wall.Base:House-Wall-Wall.Base
+7c440b48-fa70-4869-9c87-c4437c607b14:House/Wall/Wall.Border:House-Wall-Wall.Border
+db540865-cd9f-49cd-b224-8c2eee7b2b5c:House/Wall/Wall.Doorway:House-Wall-Wall.Doorway
+e6029c16-86be-468e-8fae-14b418b47885:House/Wall/Wall.Feature:House-Wall-Wall.Feature
+1077c8fa-4731-4b2b-9317-6f8b44e4302e:House/Wall/Wall.Window:House-Wall-Wall.Window
+200ed404-2b0c-4bc8-bba3-c083bb768ed6:Indoor:Indoor
+38ab4cf6-8f75-48de-8578-67acbb1fc86c:Indoor/Bed:Indoor-Bed
+0581b96f-da71-4248-822b-26c2bb2e272f:Indoor/Decoration:Indoor-Decoration
+12e1a70d-4900-453c-af23-34fa46c0f753:Indoor/Kitchen:Indoor-Kitchen
+4462e72d-e9d5-4e70-943b-e56e37af7265:Indoor/Kitchen/Container:Indoor-Kitchen-Container
+a79c5011-d7ec-4e5e-aa1e-6c15fbcb741a:Indoor/Kitchen/Tool:Indoor-Kitchen-Tool
+09017331-57ea-4f8e-b1fe-edf21fd4fbc8:Object:Object
+6f07e531-0a4b-46ed-95c9-c683d8601bb0:Object/Item:Object-Item
+ff15ea0e-2e68-4f85-a921-5ea361b847b9:Object/Tool:Object-Tool
+34835171-477f-43dd-a3d2-34a8951c9111:Outdoor:Outdoor
+edf40a93-8b2a-41ec-b73c-4220cc87ed7d:Outdoor/Bridge:Outdoor-Bridge
+18ae2576-b8a2-4e21-ac27-d73083bd3c38:Outdoor/Container:Outdoor-Container
+c5932c1f-113a-4185-b07e-3d6f4fe223e8:Outdoor/Decoration:Outdoor-Decoration
+e05da236-8c9a-42a0-821a-64be8a0809bc:Outdoor/Fence:Outdoor-Fence
+0d0fa08c-4c87-4d66-8563-54dd204368b9:Outdoor/Flag:Outdoor-Flag
+b9e3effd-2559-4e8f-870f-64585c51f991:Outdoor/Structure:Outdoor-Structure
+95c846f6-c476-4a6f-a79c-86ba42e2fe5e:Terrain:Terrain
+16b279fb-b946-4b41-9b4b-ae3884160993:Terrain/Grass:Terrain-Grass
+065697e3-3e46-486e-8dd9-8da3047d8d8c:Terrain/Moving:Terrain-Moving
+0a36dc7b-530c-45e2-b7e9-e32793e94ee8:Terrain/Obstacle:Terrain-Obstacle
+c88957e4-9e43-4c19-bc1c-d53bcf74d366:Terrain/Ressource:Terrain-Ressource
+e2ef2d0a-9f84-42ef-a734-13f448dbf14b:Terrain/Road:Terrain-Road
+cb8dd60a-f790-4c72-bf0f-ff13f67041de:Terrain/Rock:Terrain-Rock
+ae600b53-93de-4c21-b878-955c2ae40989:Terrain/Snow:Terrain-Snow
+c969a993-a90d-4b31-98c1-24082b500280:Terrain/Wood:Terrain-Wood
+79fd8eb0-e8b1-4eb9-8221-6a4e030f9a34:Vehicule:Vehicule
+fc3788e2-e056-4bfc-8d07-340ff85e07d3:Vehicule/Ground:Vehicule-Ground
+629bf81e-4c70-4a62-bd8f-a9abe07e0d0e:Vehicule/Ground/Car:Vehicule-Ground-Car
+ace56776-f137-4116-8380-cd25ed7f7e37:Vehicule/Ground/Construction:Vehicule-Ground-Construction
+dcbb01fc-3e3d-4bfe-b92e-95726db1edd5:Vehicule/Ground/Debris:Vehicule-Ground-Debris
+a07d9e22-d406-4c58-afde-0b2c10655ea7:Vehicule/Ground/Racing Car:Vehicule-Ground-Racing Car
+f2d142ad-eedd-42e6-9a43-011c0a1ee131:Vehicule/Ground/SUV:Vehicule-Ground-SUV
+f5a91e98-580a-4bd1-9932-a7c250aec5dd:Vehicule/Ground/Service:Vehicule-Ground-Service
+bd26cca1-03d5-4730-9b0d-30fd1afb4aa5:Vehicule/Ground/Truck:Vehicule-Ground-Truck
+bda59b48-9149-4c01-91bc-1efe555f03e2:Vehicule/Ground/Wheel:Vehicule-Ground-Wheel
+467c4052-be53-46ec-b07d-f198f19b6b4c:Vehicule/Siege Engine:Vehicule-Siege Engine
+abd897c1-2169-420c-b4d4-914b6d76c100:Vehicule/Water:Vehicule-Water
+4fc387e5-4017-4bdf-8ea9-2e01d570c271:Vehicule/Water/Boat - Boat:Vehicule-Water-Boat - Boat
+c01acd43-3cbe-4428-a812-396186941efd:Vehicule/Water/Boat - Row Boat:Vehicule-Water-Boat - Row Boat
+74cdcc30-72f0-42f9-9b1e-389199411d14:Vehicule/Water/Boat - Sail Boat:Vehicule-Water-Boat - Sail Boat
+a28ccdb2-9bca-4517-9ffb-b17aafdffbd0:Vehicule/Water/Boat - Speed Boat:Vehicule-Water-Boat - Speed Boat
+463bf685-b9b1-4720-936b-c8b59523087f:Vehicule/Water/Ship:Vehicule-Water-Ship

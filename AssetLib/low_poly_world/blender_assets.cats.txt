@@ -1,0 +1,18 @@
+# This is an Asset Catalog Definition file for Blender.
+#
+# Empty lines and lines starting with `#` will be ignored.
+# The first non-ignored line should be the version indicator.
+# Other lines are of the format "UUID:catalog/path/for/assets:simple catalog name"
+
+VERSION 1
+
+139ed5a7-a61b-4fc5-86f4-5302bf260bd2:Collections:Collections
+c843d741-f628-45c5-a45c-a743e0ad51ae:Flora:Flora
+1b2e480a-9fa0-40fc-8380-371311278c97:Flora/Plant:Flora-Plant
+8921e6c5-674b-4c3e-a955-92a0d7a6f579:Flora/Tree:Flora-Tree
+d5fd5349-7dc0-4b41-9a0a-b28936fe2bce:Outdoor:Outdoor
+ba3fd232-0022-49cb-8acf-2d7897db0f11:Outdoor/Decoration:Outdoor-Decoration
+01edee60-29f1-4a22-95bc-332cc1cc58c5:Outdoor/Structure:Outdoor-Structure
+927989ce-94be-463d-897c-e08876a92d83:Terrain:Terrain
+48207ccf-4669-4b8b-b120-c086c337a69d:Terrain/Road:Terrain-Road
+bd3d6a97-f592-4180-849b-3cb7f0e1ff0d:Terrain/Rock:Terrain-Rock
